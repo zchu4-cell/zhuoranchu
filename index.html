@@ -9,40 +9,50 @@
   <meta name="keywords" content="Zhuoran Chu, 褚卓燃, film scoring, film composer, game audio, chamber music, concert works, Eastman School of Music, composer, music portfolio">
   <meta name="author" content="Zhuoran Chu">
   <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://2rvcrybp4w-dotcom.github.io/zhuoranchu/">
+  <link rel="canonical" href="https://zchu4-cell.github.io/zhuoranchu/">
 
   <!-- Open Graph -->
   <meta property="og:title" content="Zhuoran Chu 褚卓燃 | Composer & Film Scorer">
   <meta property="og:description" content="Film scoring, chamber music, and game audio. Currently studying at Eastman School of Music.">
   <meta property="og:image" content="assets/photo.jpg">
-  <meta property="og:url" content="https://2rvcrybp4w-dotcom.github.io/zhuoranchu/">
+  <meta property="og:url" content="https://zchu4-cell.github.io/zhuoranchu/">
   <meta property="og:type" content="website">
   <meta name="twitter:card" content="summary_large_image">
 
-  <title>Zhuoran Chu 褚卓燃 | Film Scoring · Chamber Music · Game Audio</title>
+  <title data-i18n="pageTitle">Zhuoran Chu 褚卓燃 | Film Scoring · Chamber Music · Game Audio</title>
 
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20261202b" />
+  <link rel="stylesheet" href="styles.css?v=20261204b" />
 </head>
 <body>
   <!-- Navigation -->
   <nav class="navbar" role="navigation" aria-label="Main navigation">
     <div class="container">
-      <a href="index.html" class="logo">
-        <img src="favicon.svg" alt="Zhuoran Chu logo" />
+      <a href="index.html" class="logo" aria-label="Zhuoran Chu">
+        <svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true">
+          <rect width="64" height="64" rx="14" fill="#fffdf9"/>
+          <rect width="62" height="62" x="1" y="1" rx="13" fill="none" stroke="#f5a623" stroke-width="1.5" stroke-opacity="0.35"/>
+          <path d="M33 14c0-1.1-.9-2-2-2s-2 .9-2 2v24.6c-2.2-2.1-5.3-3.4-8.8-3.4-6.6 0-12 4.5-12 10s5.4 10 12 10 12-4.5 12-10V14z" fill="#f5a623"/>
+          <path d="M31 14v28" stroke="#f5a623" stroke-width="5" stroke-linecap="round"/>
+        </svg>
         <span>Zhuoran Chu</span>
       </a>
       <button class="hamburger" aria-label="Toggle menu" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
       <div class="nav-links">
-        <a href="index.html#about">About</a>
-        <a href="index.html#reel">Reel</a>
-        <a href="bio.html">Works</a>
-        <a href="index.html#connect">Contact</a>
+        <a href="index.html#about" data-i18n="navAbout">About</a>
+        <a href="index.html#reel" data-i18n="navReel">Reel</a>
+        <a href="bio.html" data-i18n="navWorks">Works</a>
+        <a href="index.html#connect" data-i18n="navContact">Contact</a>
+        <button class="lang-toggle" id="langToggle" aria-label="Switch language" title="Switch language">
+          <span class="lang-opt" id="langEn">EN</span>
+          <span class="lang-divider">/</span>
+          <span class="lang-opt" id="langZh">中</span>
+        </button>
       </div>
     </div>
   </nav>
@@ -58,16 +68,16 @@
   <header class="hero">
     <div class="container hero-grid">
       <div class="hero-content">
-        <p class="eyebrow">Music Composition & Production</p>
-        <h1>Film Scoring,<br>Chamber Music,<br><span>Solo Work</span></h1>
+        <p class="eyebrow" data-i18n="heroEyebrow">Music Composition & Production</p>
+        <h1 data-i18n="heroTitle">Film Scoring,<br>Chamber Music,<br><span>Solo Work</span></h1>
         <blockquote class="hero-quote">
-          "Everything we do is music."
+          <span data-i18n="heroQuote">"Everything we do is music."</span>
           <cite>— John Cage</cite>
         </blockquote>
-        <p class="hero-subtitle">Create emotive soundtracks, intimate chamber pieces, and memorable solo compositions.</p>
+        <p class="hero-subtitle" data-i18n="heroSubtitle">Create emotive soundtracks, intimate chamber pieces, and memorable solo compositions.</p>
         <div class="hero-actions">
-          <a class="button" href="index.html#connect">Contact Me</a>
-          <a class="button button-outline" href="bio.html">View Works</a>
+          <a class="button" href="index.html#connect" data-i18n="heroContact">Contact Me</a>
+          <a class="button button-outline" href="bio.html" data-i18n="heroWorks">View Works</a>
         </div>
       </div>
     </div>
@@ -81,26 +91,26 @@
           <img src="assets/photo.jpg" alt="Zhuoran Chu" />
         </div>
         <div class="about-text">
-          <span class="section-label">About Me</span>
-          <h2>Composer crafting music for images, games, and the concert hall.</h2>
-          <p>Zhuoran Chu is a composer from <strong>Shenzhen, China</strong>, completing his undergraduate degree in <strong>Classical Composition</strong> at the <strong>Eastman School of Music</strong>. This fall, he will begin his <strong>Master's in Film Scoring at NYU Steinhardt</strong>.</p>
-          <p>Zhuoran has scored short film projects, composed concert and chamber works, and contributed music to independent game titles. He is currently interning at <strong>Tencent</strong>'s video production department.</p>
+          <span class="section-label" data-i18n="aboutLabel">About Me</span>
+          <h2 data-i18n="aboutHeading">Composer crafting music for images, games, and the concert hall.</h2>
+          <p data-i18n="aboutP1">Zhuoran Chu is a composer from <strong>Shenzhen, China</strong>, completing his undergraduate degree in <strong>Classical Composition</strong> at the <strong>Eastman School of Music</strong>. This fall, he will begin his <strong>Master's in Film Scoring at NYU Steinhardt</strong>.</p>
+          <p data-i18n="aboutP2">Zhuoran has scored short film projects, composed concert and chamber works, and contributed music to independent game titles. He is currently interning at <strong>Tencent</strong>'s video production department.</p>
           <div class="about-meta">
             <div class="meta-item">
-              <h4>Education</h4>
-              <p>Eastman School of Music<br>NYU Steinhardt</p>
+              <h4 data-i18n="metaEducation">Education</h4>
+              <p data-i18n="metaEducationVal">Eastman School of Music<br>NYU Steinhardt</p>
             </div>
             <div class="meta-item">
-              <h4>Focus</h4>
-              <p>Film Scoring<br>Game Audio<br>Chamber Music</p>
+              <h4 data-i18n="metaFocus">Focus</h4>
+              <p data-i18n="metaFocusVal">Film Scoring<br>Game Audio<br>Chamber Music</p>
             </div>
             <div class="meta-item">
-              <h4>Location</h4>
-              <p>Rochester, NY<br>Shenzhen, China</p>
+              <h4 data-i18n="metaLocation">Location</h4>
+              <p data-i18n="metaLocationVal">Rochester, NY<br>Shenzhen, China</p>
             </div>
             <div class="meta-item">
-              <h4>Experience</h4>
-              <p>Intern @ Tencent<br>Independent Game Audio</p>
+              <h4 data-i18n="metaExperience">Experience</h4>
+              <p data-i18n="metaExperienceVal">Intern @ Tencent<br>Independent Game Audio</p>
             </div>
           </div>
         </div>
@@ -110,9 +120,9 @@
     <!-- Specialization -->
     <section id="chamber" class="section feature-section fade-in">
       <div class="container">
-        <span class="section-label">Specialization</span>
-        <h3>Soundtracks that move images</h3>
-        <p>From dramatic scenes to contemplative moments, I craft thematic music that supports emotion, pacing, and narrative clarity. Blending film scoring tradition with jazz and experimental influences to create distinctive sonic identities.</p>
+        <span class="section-label" data-i18n="specializationLabel">Specialization</span>
+        <h3 data-i18n="specializationHeading">Soundtracks that move images</h3>
+        <p data-i18n="specializationText">From dramatic scenes to contemplative moments, I craft thematic music that supports emotion, pacing, and narrative clarity. Blending film scoring tradition with jazz and experimental influences to create distinctive sonic identities.</p>
       </div>
     </section>
 
@@ -121,9 +131,9 @@
       <div class="container">
         <div class="reel-header">
           <div class="section-header">
-            <span class="section-label">Reel</span>
-            <h2>Watch &amp; listen</h2>
-            <p>Selected film scores and game music in the video theatre, concert works in the audio room below.</p>
+            <span class="section-label" data-i18n="reelLabel">Reel</span>
+            <h2 data-i18n="reelHeading">Watch &amp; listen</h2>
+            <p data-i18n="reelIntro">Selected film scores and game music in the video theatre, concert works in the audio room below.</p>
           </div>
         </div>
 
@@ -132,7 +142,7 @@
           <div class="reel-block-head">
             <h3 class="reel-block-title">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="2.18"/><line x1="7" y1="2" x2="7" y2="22"/><line x1="17" y1="2" x2="17" y2="22"/><line x1="2" y1="12" x2="22" y2="12"/></svg>
-              Video
+              <span data-i18n="videoBlockTitle">Video</span>
             </h3>
             <span class="reel-block-count" id="videoCount"></span>
           </div>
@@ -144,8 +154,8 @@
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <polygon points="5 3 19 12 5 21 5 3"></polygon>
                   </svg>
-                  <p>Select a score to watch</p>
-                  <span class="hint">Pick a film or game cue from the list.</span>
+                  <p data-i18n="videoEmptyTitle">Select a score to watch</p>
+                  <span class="hint" data-i18n="videoEmptyHint">Pick a film or game cue from the list.</span>
                 </div>
               </div>
 
@@ -236,14 +246,14 @@
               <div class="reel-info">
                 <div class="reel-info-top">
                   <div>
-                    <div class="reel-now-title" id="videoTitle">Nothing playing</div>
+                    <div class="reel-now-title" id="videoTitle" data-i18n="videoNothingPlaying">Nothing playing</div>
                     <div class="reel-now-meta">
                       <span class="reel-type-badge" id="videoBadge">—</span>
                       <span id="videoYear"></span>
                     </div>
                   </div>
                 </div>
-                <p class="reel-now-desc" id="videoDesc">Choose a score from the list to watch.</p>
+                <p class="reel-now-desc" id="videoDesc" data-i18n="videoChooseHint">Choose a score from the list to watch.</p>
               </div>
             </div>
 
@@ -256,7 +266,7 @@
           <div class="reel-block-head">
             <h3 class="reel-block-title">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
-              Audio
+              <span data-i18n="audioBlockTitle">Audio</span>
             </h3>
             <span class="reel-block-count" id="audioCount"></span>
           </div>
@@ -264,7 +274,7 @@
           <div class="audio-room" id="audioRoom">
             <div class="audio-room-head">
               <div>
-                <div class="audio-now-title" id="audioTitle">Select a work</div>
+                <div class="audio-now-title" id="audioTitle" data-i18n="audioSelectWork">Select a work</div>
                 <div class="audio-now-meta">
                   <span class="reel-type-badge" id="audioBadge">Concert</span>
                   <span id="audioYear"></span>
@@ -338,7 +348,7 @@
               </div>
             </div>
 
-            <p class="audio-now-desc" id="audioDesc">Concert and chamber works — pick one to listen.</p>
+            <p class="audio-now-desc" id="audioDesc" data-i18n="audioDesc">Concert and chamber works — pick one to listen.</p>
           </div>
 
           <div class="audio-list" id="audioPlaylist" role="list" aria-label="Audio works"></div>
@@ -349,11 +359,11 @@
     <!-- Contact -->
     <section id="connect" class="section contact-section fade-in">
       <div class="container">
-        <span class="section-label">Contact</span>
-        <h2>Let's Work Together</h2>
-        <p>Interested in a custom score, chamber commission, or game project? Reach out and let's discuss your vision.</p>
+        <span class="section-label" data-i18n="contactLabel">Contact</span>
+        <h2 data-i18n="contactHeading">Let's Work Together</h2>
+        <p data-i18n="contactText">Interested in a custom score, chamber commission, or game project? Reach out and let's discuss your vision.</p>
         <div class="contact-buttons">
-          <a class="button" href="mailto:zhuorango2022@163.com">Email Me</a>
+          <a class="button" href="mailto:zhuorango2022@163.com" data-i18n="contactEmail">Email Me</a>
           <a class="button button-outline" href="https://www.youtube.com/@Zhuoran-gy2zw" target="_blank" rel="noopener">YouTube</a>
         </div>
       </div>
@@ -372,10 +382,138 @@
         Email
       </a>
     </div>
-    <p class="footer-copy">© 2026 Zhuoran Chu 褚卓燃 | Film Scoring · Chamber Music · Game Audio · All Rights Reserved.</p>
+    <p class="footer-copy" data-i18n="footerCopy">© 2026 Zhuoran Chu 褚卓燃 | Film Scoring · Chamber Music · Game Audio · All Rights Reserved.</p>
   </footer>
 
   <script>
+    /* ========================
+       INTERNATIONALIZATION
+       ======================== */
+    const TRANSLATIONS = {
+      en: {
+        pageTitle: 'Zhuoran Chu 褚卓燃 | Film Scoring · Chamber Music · Game Audio',
+        navAbout: 'About',
+        navReel: 'Reel',
+        navWorks: 'Works',
+        navContact: 'Contact',
+        heroEyebrow: 'Music Composition & Production',
+        heroTitle: 'Film Scoring,<br>Chamber Music,<br><span>Solo Work</span>',
+        heroQuote: '"Everything we do is music."',
+        heroSubtitle: 'Create emotive soundtracks, intimate chamber pieces, and memorable solo compositions.',
+        heroContact: 'Contact Me',
+        heroWorks: 'View Works',
+        aboutLabel: 'About Me',
+        aboutHeading: 'Composer crafting music for images, games, and the concert hall.',
+        aboutP1: 'Zhuoran Chu is a composer from <strong>Shenzhen, China</strong>, completing his undergraduate degree in <strong>Classical Composition</strong> at the <strong>Eastman School of Music</strong>. This fall, he will begin his <strong>Master\'s in Film Scoring at NYU Steinhardt</strong>.',
+        aboutP2: 'Zhuoran has scored short film projects, composed concert and chamber works, and contributed music to independent game titles. He is currently interning at <strong>Tencent</strong>\'s video production department.',
+        metaEducation: 'Education',
+        metaEducationVal: 'Eastman School of Music<br>NYU Steinhardt',
+        metaFocus: 'Focus',
+        metaFocusVal: 'Film Scoring<br>Game Audio<br>Chamber Music',
+        metaLocation: 'Location',
+        metaLocationVal: 'Rochester, NY<br>Shenzhen, China',
+        metaExperience: 'Experience',
+        metaExperienceVal: 'Intern @ Tencent<br>Independent Game Audio',
+        specializationLabel: 'Specialization',
+        specializationHeading: 'Soundtracks that move images',
+        specializationText: 'From dramatic scenes to contemplative moments, I craft thematic music that supports emotion, pacing, and narrative clarity. Blending film scoring tradition with jazz and experimental influences to create distinctive sonic identities.',
+        reelLabel: 'Reel',
+        reelHeading: 'Watch & listen',
+        reelIntro: 'Selected film scores and game music in the video theatre, concert works in the audio room below.',
+        videoBlockTitle: 'Video',
+        videoEmptyTitle: 'Select a score to watch',
+        videoEmptyHint: 'Pick a film or game cue from the list.',
+        videoNothingPlaying: 'Nothing playing',
+        videoChooseHint: 'Choose a score from the list to watch.',
+        audioBlockTitle: 'Audio',
+        audioSelectWork: 'Select a work',
+        audioDesc: 'Concert and chamber works — pick one to listen.',
+        contactLabel: 'Contact',
+        contactHeading: 'Let\'s Work Together',
+        contactText: 'Interested in a custom score, chamber commission, or game project? Reach out and let\'s discuss your vision.',
+        contactEmail: 'Email Me',
+        footerCopy: '© 2026 Zhuoran Chu 褚卓燃 | Film Scoring · Chamber Music · Game Audio · All Rights Reserved.'
+      },
+      zh: {
+        pageTitle: '褚卓燃 | 电影配乐 · 室内乐 · 游戏音乐',
+        navAbout: '关于',
+        navReel: '作品集',
+        navWorks: '作品',
+        navContact: '联系',
+        heroEyebrow: '音乐作曲与制作',
+        heroTitle: '电影配乐，<br>室内乐，<br><span>独奏作品</span>',
+        heroQuote: '“我们所做的一切都是音乐。”',
+        heroSubtitle: '创作动人的电影原声、亲密的室内乐作品与难忘的独奏曲目。',
+        heroContact: '联系我',
+        heroWorks: '查看作品',
+        aboutLabel: '关于我',
+        aboutHeading: '为影像、游戏与音乐厅创作的作曲家。',
+        aboutP1: '褚卓燃来自中国<strong>深圳</strong>，现于<strong>伊斯曼音乐学院</strong>完成<strong>古典作曲</strong>本科学业。今年秋季，他将前往<strong>纽约大学 Steinhardt 学院</strong>攻读<strong>电影配乐硕士</strong>。',
+        aboutP2: '他曾为多部短片配乐，创作音乐会与室内乐作品，并为独立游戏提供音乐。目前他正在<strong>腾讯</strong>视频制作部门实习。',
+        metaEducation: '教育',
+        metaEducationVal: '伊斯曼音乐学院<br>纽约大学 Steinhardt',
+        metaFocus: '方向',
+        metaFocusVal: '电影配乐<br>游戏音乐<br>室内乐',
+        metaLocation: '所在地',
+        metaLocationVal: '纽约州罗切斯特<br>中国深圳',
+        metaExperience: '经历',
+        metaExperienceVal: '腾讯实习<br>独立游戏音乐',
+        specializationLabel: '专长',
+        specializationHeading: '让画面动起来',
+        specializationText: '从戏剧场景到沉思时刻，我创作主题性音乐以支撑情绪、节奏与叙事清晰度。融合电影配乐传统与爵士、实验音乐影响，打造独特的声音身份。',
+        reelLabel: '作品集',
+        reelHeading: '视听作品',
+        reelIntro: '精选电影配乐与游戏音乐在视频剧场播放，音乐会作品在下方音频室收听。',
+        videoBlockTitle: '视频',
+        videoEmptyTitle: '选择一个作品观看',
+        videoEmptyHint: '从列表中选择一部电影或游戏片段。',
+        videoNothingPlaying: '未播放',
+        videoChooseHint: '从列表中选择一个作品观看。',
+        audioBlockTitle: '音频',
+        audioSelectWork: '选择一个作品',
+        audioDesc: '音乐会与室内乐作品 — 选择一个收听。',
+        contactLabel: '联系',
+        contactHeading: '一起合作',
+        contactText: '对定制配乐、室内乐委约或游戏项目感兴趣？请联系我，一起探讨你的愿景。',
+        contactEmail: '发邮件',
+        footerCopy: '© 2026 褚卓燃 Zhuoran Chu | 电影配乐 · 室内乐 · 游戏音乐 · 版权所有'
+      }
+    };
+
+    let currentLang = localStorage.getItem('zhuoran-lang') || 'en';
+
+    function setLanguage(lang) {
+      if (!TRANSLATIONS[lang]) lang = 'en';
+      currentLang = lang;
+      localStorage.setItem('zhuoran-lang', lang);
+      document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.dataset.i18n;
+        const text = TRANSLATIONS[lang][key];
+        if (text === undefined) return;
+        if (key === 'pageTitle') {
+          document.title = text;
+        } else if (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA') {
+          el.placeholder = text;
+        } else {
+          el.innerHTML = text;
+        }
+      });
+
+      const langEn = document.getElementById('langEn');
+      const langZh = document.getElementById('langZh');
+      if (langEn) langEn.classList.toggle('is-active', lang === 'en');
+      if (langZh) langZh.classList.toggle('is-active', lang === 'zh');
+
+      // Update dynamic player labels that live in JS
+      if (typeof updatePlayerLabels === 'function') updatePlayerLabels();
+    }
+
+    document.getElementById('langToggle').addEventListener('click', () => {
+      setLanguage(currentLang === 'en' ? 'zh' : 'en');
+    });
+
     // Navbar scroll effect
     const navbar = document.querySelector('.navbar');
     window.addEventListener('scroll', () => {
@@ -533,11 +671,8 @@
        right player automatically based on `type`.
        ================================================================= */
     const CATEGORY_LABEL = { film: 'Film', game: 'Game', concert: 'Concert' };
-    const CATEGORY_ICON = {
-      film: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="2.18"/><line x1="7" y1="2" x2="7" y2="22"/><line x1="17" y1="2" x2="17" y2="22"/><line x1="2" y1="12" x2="22" y2="12"/></svg>',
-      game: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="11" width="12" height="8" rx="2"/><path d="M8 11V9a4 4 0 0 1 8 0v2"/></svg>',
-      concert: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>'
-    };
+    const CATEGORY_LABEL_ZH = { film: '电影', game: '游戏', concert: '音乐会' };
+    const PLAY_ICON = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7 4 21 12 7 20 7 4"></polygon></svg>';
 
     const VIDEO_TRACKS = REEL_TRACKS.filter(t => t.type !== 'audio');
     const AUDIO_TRACKS = REEL_TRACKS.filter(t => t.type === 'audio');
@@ -551,9 +686,12 @@
       return m + ':' + String(s).padStart(2, '0');
     }
 
-    function icon(cat, size) {
-      return (CATEGORY_ICON[cat] || CATEGORY_ICON.film)
-        .replace('viewBox', 'width="' + size + '" height="' + size + '" viewBox');
+    function categoryLabel(cat) {
+      return (currentLang === 'zh' ? CATEGORY_LABEL_ZH : CATEGORY_LABEL)[cat] || cat;
+    }
+
+    function icon(size) {
+      return PLAY_ICON.replace('viewBox', 'width="' + size + '" height="' + size + '" viewBox');
     }
 
     function pointerFraction(el, clientX) {
@@ -673,7 +811,6 @@
 
       countEl.textContent = VIDEO_TRACKS.length + (VIDEO_TRACKS.length === 1 ? ' work' : ' works');
 
-      /* --- playlist --- */
       function renderPlaylist() {
         listEl.innerHTML = '';
         VIDEO_TRACKS.forEach(track => {
@@ -682,10 +819,10 @@
           btn.setAttribute('role', 'listitem');
           btn.dataset.id = track.id;
           btn.innerHTML =
-            '<span class="reel-item-thumb">' + icon(track.category, 19) + '</span>' +
+            '<span class="reel-item-thumb">' + icon(19) + '</span>' +
             '<span class="reel-item-body">' +
               '<span class="reel-item-title">' + track.title + '</span>' +
-              '<span class="reel-item-sub">' + (CATEGORY_LABEL[track.category] || '') +
+              '<span class="reel-item-sub">' + categoryLabel(track.category) +
                 (track.year ? ' · ' + track.year : '') + '</span>' +
             '</span>' +
             '<span class="reel-item-dur">' + (track.duration || '—') + '</span>';
@@ -753,7 +890,7 @@
         currentId = id;
 
         titleEl.textContent = track.title;
-        badgeEl.textContent = CATEGORY_LABEL[track.category] || '—';
+        badgeEl.textContent = categoryLabel(track.category) || '—';
         yearEl.textContent = track.year ? '· ' + track.year : '';
         descEl.textContent = track.desc || '';
         resetProgress();
@@ -761,7 +898,7 @@
 
         if (!track.src) {
           stage.insertAdjacentHTML('beforeend',
-            '<div class="reel-empty">' + icon(track.category, 54) +
+            '<div class="reel-empty">' + icon(54) +
             '<p>' + track.title + '</p>' +
             '<span class="hint">Media pending — add the file to <code>media/</code>.</span></div>');
           controls.classList.add('is-disabled');
@@ -914,6 +1051,17 @@
         if (e.key === 'f' || e.key === 'F') fullBtn.click();
       });
 
+      window.updatePlayerLabels = function() {
+        renderPlaylist();
+        // refresh current track metadata if one is loaded
+        if (currentId) {
+          const track = VIDEO_TRACKS.find(t => t.id === currentId);
+          if (track) {
+            badgeEl.textContent = categoryLabel(track.category) || '—';
+          }
+        }
+      };
+
       renderPlaylist();
       controls.classList.add('is-disabled');
       playBtn.disabled = true;
@@ -955,7 +1103,7 @@
       const ctx = canvas.getContext('2d');
       let media = null;
       let currentId = null;
-      let peaks = null;          // Float32Array of 0..1 peak heights
+      let peaks = null;
       let peakLoading = false;
       let hoverFrac = -1;
 
@@ -1007,13 +1155,11 @@
           ctx.fill();
         }
 
-        // progress needle
         if (progress > 0) {
           ctx.fillStyle = 'rgba(28, 28, 30, 0.55)';
           ctx.fillRect(progress * w, 0, 1.5, h);
         }
 
-        // hover marker
         if (hoverFrac >= 0) {
           ctx.fillStyle = 'rgba(28, 28, 30, 0.18)';
           ctx.fillRect(hoverFrac * w, 0, 1, h);
@@ -1100,7 +1246,7 @@
             '</span>' +
             '<span class="audio-item-body">' +
               '<span class="audio-item-title">' + track.title + '</span>' +
-              '<span class="audio-item-sub">' + (CATEGORY_LABEL[track.category] || '') +
+              '<span class="audio-item-sub">' + categoryLabel(track.category) +
                 (track.year ? ' · ' + track.year : '') + '</span>' +
             '</span>' +
             '<span class="audio-item-dur">' + (track.duration || '—') + '</span>';
@@ -1141,7 +1287,7 @@
         currentId = id;
 
         titleEl.textContent = track.title;
-        badgeEl.textContent = CATEGORY_LABEL[track.category] || 'Concert';
+        badgeEl.textContent = categoryLabel(track.category) || 'Concert';
         yearEl.textContent = track.year ? '· ' + track.year : '';
         descEl.textContent = track.desc || '';
         curEl.textContent = '0:00';
@@ -1268,11 +1414,23 @@
 
       window.addEventListener('resize', () => draw());
 
+      const oldUpdate = window.updatePlayerLabels || function(){};
+      window.updatePlayerLabels = function() {
+        oldUpdate();
+        renderList();
+        if (currentId) {
+          const track = AUDIO_TRACKS.find(t => t.id === currentId);
+          if (track) badgeEl.textContent = categoryLabel(track.category) || 'Concert';
+        }
+      };
+
       renderList();
       vol.reset();
       draw();
     })();
 
+    // Apply saved language after all UI is built
+    setLanguage(currentLang);
   </script>
 </body>
 </html>
