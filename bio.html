@@ -5,29 +5,39 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="Selected works by Zhuoran Chu — film scoring, game audio, and chamber music portfolio.">
   <meta name="author" content="Zhuoran Chu">
-  <title>Works | Zhuoran Chu 褚卓燃</title>
+  <title data-i18n="pageTitle">Works | Zhuoran Chu 褚卓燃</title>
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20261202b" />
+  <link rel="stylesheet" href="styles.css?v=20261204b" />
 </head>
 <body>
   <nav class="navbar" role="navigation" aria-label="Main navigation">
     <div class="container">
-      <a href="index.html" class="logo">
-        <img src="favicon.svg" alt="Zhuoran Chu logo" />
+      <a href="index.html" class="logo" aria-label="Zhuoran Chu">
+        <svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true">
+          <rect width="64" height="64" rx="14" fill="#fffdf9"/>
+          <rect width="62" height="62" x="1" y="1" rx="13" fill="none" stroke="#f5a623" stroke-width="1.5" stroke-opacity="0.35"/>
+          <path d="M33 14c0-1.1-.9-2-2-2s-2 .9-2 2v24.6c-2.2-2.1-5.3-3.4-8.8-3.4-6.6 0-12 4.5-12 10s5.4 10 12 10 12-4.5 12-10V14z" fill="#f5a623"/>
+          <path d="M31 14v28" stroke="#f5a623" stroke-width="5" stroke-linecap="round"/>
+        </svg>
         <span>Zhuoran Chu</span>
       </a>
       <button class="hamburger" aria-label="Toggle menu" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
       <div class="nav-links">
-        <a href="index.html">Home</a>
-        <a href="bio.html#film-projects">Film</a>
-        <a href="bio.html#game-projects">Game</a>
-        <a href="bio.html#concert-works">Concert</a>
-        <a href="index.html#connect">Contact</a>
+        <a href="index.html" data-i18n="navHome">Home</a>
+        <a href="bio.html#film-projects" data-i18n="navFilm">Film</a>
+        <a href="bio.html#game-projects" data-i18n="navGame">Game</a>
+        <a href="bio.html#concert-works" data-i18n="navConcert">Concert</a>
+        <a href="index.html#connect" data-i18n="navContact">Contact</a>
+        <button class="lang-toggle" id="langToggle" aria-label="Switch language" title="Switch language">
+          <span class="lang-opt" id="langEn">EN</span>
+          <span class="lang-divider">/</span>
+          <span class="lang-opt" id="langZh">中</span>
+        </button>
       </div>
     </div>
   </nav>
@@ -40,9 +50,9 @@
 
   <header class="bio-hero">
     <div class="container bio-hero-content">
-      <span class="section-label">Portfolio</span>
-      <h1>Selected Works</h1>
-      <p>A curated collection of film scores, game music, and concert compositions. Click any project to learn more — video and audio tracks will be added as they become available.</p>
+      <span class="section-label" data-i18n="heroLabel">Portfolio</span>
+      <h1 data-i18n="heroHeading">Selected Works</h1>
+      <p data-i18n="heroText">A curated collection of film scores, game music, and concert compositions. Click any project to learn more — video and audio tracks will be added as they become available.</p>
     </div>
   </header>
 
@@ -51,8 +61,8 @@
     <section id="film-projects" class="bio-section fade-in">
       <div class="container">
         <div class="bio-section-header">
-          <span class="section-label">Film Scoring</span>
-          <h2>Film & Media Projects</h2>
+          <span class="section-label" data-i18n="filmLabel">Film Scoring</span>
+          <h2 data-i18n="filmHeading">Film & Media Projects</h2>
         </div>
 
         <div class="timeline">
@@ -60,7 +70,7 @@
             <div class="timeline-year">2025</div>
             <div class="timeline-content">
               <h3>When Dogs Dream</h3>
-              <p>Full film score — an emotionally rich project exploring the dreamlike inner world of dogs through music. A blend of orchestral warmth and whimsical textures.</p>
+              <p data-i18n="whenDogsDreamDesc">Full film score — an emotionally rich project exploring the dreamlike inner world of dogs through music. A blend of orchestral warmth and whimsical textures.</p>
               <div class="video-card" data-project="when-dogs-dream">
                 <div class="video-placeholder">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
@@ -69,8 +79,8 @@
                     <line x1="17" y1="2" x2="17" y2="22"></line>
                     <line x1="2" y1="12" x2="22" y2="12"></line>
                   </svg>
-                  <p>Video coming soon</p>
-                  <span class="hint">Replace with local video or embedded player</span>
+                  <p data-i18n="videoComingSoon">Video coming soon</p>
+                  <span class="hint" data-i18n="replaceWithVideo">Replace with local video or embedded player</span>
                 </div>
               </div>
             </div>
@@ -80,7 +90,7 @@
             <div class="timeline-year">2025</div>
             <div class="timeline-content">
               <h3>Saving Private Ryan</h3>
-              <p>War film scoring project focusing on the integration of heavy sound effects with musical storytelling. One of the most challenging projects in terms of balancing dramatic intensity with emotional clarity.</p>
+              <p data-i18n="savingRyanDesc">War film scoring project focusing on the integration of heavy sound effects with musical storytelling. One of the most challenging projects in terms of balancing dramatic intensity with emotional clarity.</p>
               <div class="video-card" data-project="saving-private-ryan">
                 <div class="video-placeholder">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
@@ -89,8 +99,8 @@
                     <line x1="17" y1="2" x2="17" y2="22"></line>
                     <line x1="2" y1="12" x2="22" y2="12"></line>
                   </svg>
-                  <p>Video coming soon</p>
-                  <span class="hint">Replace with local video or embedded player</span>
+                  <p data-i18n="videoComingSoon">Video coming soon</p>
+                  <span class="hint" data-i18n="replaceWithVideo">Replace with local video or embedded player</span>
                 </div>
               </div>
             </div>
@@ -100,7 +110,7 @@
             <div class="timeline-year">2025</div>
             <div class="timeline-content">
               <h3>Transformer: The Prime Speech</h3>
-              <p>Sci-fi scoring challenge exploring futuristic sound palettes and synthesizer textures. Pushed the boundaries of my orchestration and electronic music skills.</p>
+              <p data-i18n="transformerDesc">Sci-fi scoring challenge exploring futuristic sound palettes and synthesizer textures. Pushed the boundaries of my orchestration and electronic music skills.</p>
               <div class="video-card" data-project="transformers">
                 <div class="video-placeholder">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
@@ -109,8 +119,8 @@
                     <line x1="17" y1="2" x2="17" y2="22"></line>
                     <line x1="2" y1="12" x2="22" y2="12"></line>
                   </svg>
-                  <p>Video coming soon</p>
-                  <span class="hint">Replace with local video or embedded player</span>
+                  <p data-i18n="videoComingSoon">Video coming soon</p>
+                  <span class="hint" data-i18n="replaceWithVideo">Replace with local video or embedded player</span>
                 </div>
               </div>
             </div>
@@ -120,7 +130,7 @@
             <div class="timeline-year">2024</div>
             <div class="timeline-content">
               <h3>Agent 327</h3>
-              <p>First short film scoring project completed at Eastman. Experimented with different musical styles to match the on-screen narrative, from suspense to action sequences.</p>
+              <p data-i18n="agent327Desc">First short film scoring project completed at Eastman. Experimented with different musical styles to match the on-screen narrative, from suspense to action sequences.</p>
               <div class="video-card" data-project="agent-327">
                 <div class="video-placeholder">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
@@ -129,8 +139,8 @@
                     <line x1="17" y1="2" x2="17" y2="22"></line>
                     <line x1="2" y1="12" x2="22" y2="12"></line>
                   </svg>
-                  <p>Video coming soon</p>
-                  <span class="hint">Replace with local video or embedded player</span>
+                  <p data-i18n="videoComingSoon">Video coming soon</p>
+                  <span class="hint" data-i18n="replaceWithVideo">Replace with local video or embedded player</span>
                 </div>
               </div>
             </div>
@@ -143,8 +153,8 @@
     <section id="game-projects" class="bio-section fade-in">
       <div class="container">
         <div class="bio-section-header">
-          <span class="section-label">Game Audio</span>
-          <h2>Game Music</h2>
+          <span class="section-label" data-i18n="gameLabel">Game Audio</span>
+          <h2 data-i18n="gameHeading">Game Music</h2>
         </div>
 
         <div class="game-highlight">
@@ -157,9 +167,9 @@
           </div>
           <div class="project-info">
             <h3>Toymare</h3>
-            <p>A fast-paced puzzle action game where Nox the delivery cat must reassemble toy orders and fend off mischievous toys. I composed the music for the winter chapter — creating atmospheric and dynamic tracks that adapt to exploration, battle, and tense delivery sequences.</p>
-            <p class="project-note">The project challenged me to think about interactive music systems and how compositions respond to player actions in real-time.</p>
-            <a href="https://muyansang.itch.io/toymare" target="_blank" rel="noopener" class="button button-outline" style="margin-top: 24px; display: inline-flex;">🎮 Play Toymare on itch.io →</a>
+            <p data-i18n="toymareDesc1">A fast-paced puzzle action game where Nox the delivery cat must reassemble toy orders and fend off mischievous toys. I composed the music for the winter chapter — creating atmospheric and dynamic tracks that adapt to exploration, battle, and tense delivery sequences.</p>
+            <p class="project-note" data-i18n="toymareDesc2">The project challenged me to think about interactive music systems and how compositions respond to player actions in real-time.</p>
+            <a href="https://muyansang.itch.io/toymare" target="_blank" rel="noopener" class="button button-outline" style="margin-top: 24px; display: inline-flex;" data-i18n="playToymare">🎮 Play Toymare on itch.io →</a>
           </div>
         </div>
       </div>
@@ -169,14 +179,14 @@
     <section id="concert-works" class="bio-section fade-in">
       <div class="container">
         <div class="bio-section-header">
-          <span class="section-label">Concert Works</span>
-          <h2>Chamber & Solo Compositions</h2>
+          <span class="section-label" data-i18n="concertLabel">Concert Works</span>
+          <h2 data-i18n="concertHeading">Chamber & Solo Compositions</h2>
         </div>
 
         <div class="works-list">
           <div class="work-item">
             <h3>Rondos</h3>
-            <p>A concert piece that bridges classical composition techniques with cinematic musical language. The work pays homage to Jerry Goldsmith's Star Trek main title, exploring how film music conventions can translate back into the concert hall.</p>
+            <p data-i18n="rondosDesc">A concert piece that bridges classical composition techniques with cinematic musical language. The work pays homage to Jerry Goldsmith's Star Trek main title, exploring how film music conventions can translate back into the concert hall.</p>
             <div class="video-card" data-project="rondos">
               <div class="video-placeholder">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
@@ -184,15 +194,15 @@
                   <circle cx="6" cy="18" r="3"></circle>
                   <circle cx="18" cy="16" r="3"></circle>
                 </svg>
-                <p>Recording coming soon</p>
-                <span class="hint">Replace with audio or video player</span>
+                <p data-i18n="recordingComingSoon">Recording coming soon</p>
+                <span class="hint" data-i18n="replaceWithAudio">Replace with audio or video player</span>
               </div>
             </div>
           </div>
 
           <div class="work-item">
             <h3>Ocean-Dreams</h3>
-            <p>An evocative composition inspired by the movement and mystery of the ocean. Blends impressionistic harmonies with modern rhythmic structures.</p>
+            <p data-i18n="oceanDesc">An evocative composition inspired by the movement and mystery of the ocean. Blends impressionistic harmonies with modern rhythmic structures.</p>
             <div class="video-card" data-project="ocean-dreams">
               <div class="video-placeholder">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
@@ -200,15 +210,15 @@
                   <circle cx="6" cy="18" r="3"></circle>
                   <circle cx="18" cy="16" r="3"></circle>
                 </svg>
-                <p>Recording coming soon</p>
-                <span class="hint">Replace with audio or video player</span>
+                <p data-i18n="recordingComingSoon">Recording coming soon</p>
+                <span class="hint" data-i18n="replaceWithAudio">Replace with audio or video player</span>
               </div>
             </div>
           </div>
 
           <div class="work-item">
             <h3>Radiant Shadow</h3>
-            <p>A reflective solo and chamber work exploring contrasts between light and darkness, both musically and emotionally.</p>
+            <p data-i18n="radiantDesc">A reflective solo and chamber work exploring contrasts between light and darkness, both musically and emotionally.</p>
             <div class="video-card" data-project="radiant-shadow">
               <div class="video-placeholder">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
@@ -216,15 +226,15 @@
                   <circle cx="6" cy="18" r="3"></circle>
                   <circle cx="18" cy="16" r="3"></circle>
                 </svg>
-                <p>Recording coming soon</p>
-                <span class="hint">Replace with audio or video player</span>
+                <p data-i18n="recordingComingSoon">Recording coming soon</p>
+                <span class="hint" data-i18n="replaceWithAudio">Replace with audio or video player</span>
               </div>
             </div>
           </div>
         </div>
 
         <div class="performance-note">
-          <p>🎭 <strong>Performance Experience:</strong> Works selected for <strong>RIT Artist Call</strong> and performed at <strong>Eastman SongSlam</strong> — bringing live performance experience into my compositional practice through chamber ensembles, duets, and community benefit concerts.</p>
+          <p data-i18n="performanceNote">🎭 <strong>Performance Experience:</strong> Works selected for <strong>RIT Artist Call</strong> and performed at <strong>Eastman SongSlam</strong> — bringing live performance experience into my compositional practice through chamber ensembles, duets, and community benefit concerts.</p>
         </div>
       </div>
     </section>
@@ -232,11 +242,11 @@
     <!-- CTA -->
     <section class="bio-section cta fade-in">
       <div class="container">
-        <h2>Let's Create Together</h2>
-        <p class="commission-types">Currently accepting commissions for: <strong>Short film scores</strong> · <strong>Game soundtracks</strong> · <strong>Chamber commissions</strong> · <strong>Orchestral arrangements</strong></p>
+        <h2 data-i18n="ctaHeading">Let's Create Together</h2>
+        <p class="commission-types" data-i18n="ctaTypes">Currently accepting commissions for: <strong>Short film scores</strong> · <strong>Game soundtracks</strong> · <strong>Chamber commissions</strong> · <strong>Orchestral arrangements</strong></p>
         <div class="contact-buttons" style="margin-top: 32px;">
-          <a class="button" href="mailto:zhuorango2022@163.com">Get In Touch</a>
-          <a class="button button-outline" href="index.html">← Back to Home</a>
+          <a class="button" href="mailto:zhuorango2022@163.com" data-i18n="ctaEmail">Get In Touch</a>
+          <a class="button button-outline" href="index.html" data-i18n="ctaBack">← Back to Home</a>
         </div>
       </div>
     </section>
@@ -253,10 +263,118 @@
         Email
       </a>
     </div>
-    <p class="footer-copy">© 2026 Zhuoran Chu 褚卓燃 | Film Scoring · Chamber Music · Game Audio · All Rights Reserved.</p>
+    <p class="footer-copy" data-i18n="footerCopy">© 2026 Zhuoran Chu 褚卓燃 | Film Scoring · Chamber Music · Game Audio · All Rights Reserved.</p>
   </footer>
 
   <script>
+    const TRANSLATIONS = {
+      en: {
+        pageTitle: 'Works | Zhuoran Chu 褚卓燃',
+        navHome: 'Home',
+        navFilm: 'Film',
+        navGame: 'Game',
+        navConcert: 'Concert',
+        navContact: 'Contact',
+        heroLabel: 'Portfolio',
+        heroHeading: 'Selected Works',
+        heroText: 'A curated collection of film scores, game music, and concert compositions. Click any project to learn more — video and audio tracks will be added as they become available.',
+        filmLabel: 'Film Scoring',
+        filmHeading: 'Film & Media Projects',
+        whenDogsDreamDesc: 'Full film score — an emotionally rich project exploring the dreamlike inner world of dogs through music. A blend of orchestral warmth and whimsical textures.',
+        savingRyanDesc: 'War film scoring project focusing on the integration of heavy sound effects with musical storytelling. One of the most challenging projects in terms of balancing dramatic intensity with emotional clarity.',
+        transformerDesc: 'Sci-fi scoring challenge exploring futuristic sound palettes and synthesizer textures. Pushed the boundaries of my orchestration and electronic music skills.',
+        agent327Desc: 'First short film scoring project completed at Eastman. Experimented with different musical styles to match the on-screen narrative, from suspense to action sequences.',
+        videoComingSoon: 'Video coming soon',
+        replaceWithVideo: 'Replace with local video or embedded player',
+        gameLabel: 'Game Audio',
+        gameHeading: 'Game Music',
+        toymareDesc1: 'A fast-paced puzzle action game where Nox the delivery cat must reassemble toy orders and fend off mischievous toys. I composed the music for the winter chapter — creating atmospheric and dynamic tracks that adapt to exploration, battle, and tense delivery sequences.',
+        toymareDesc2: 'The project challenged me to think about interactive music systems and how compositions respond to player actions in real-time.',
+        playToymare: '🎮 Play Toymare on itch.io →',
+        concertLabel: 'Concert Works',
+        concertHeading: 'Chamber & Solo Compositions',
+        rondosDesc: 'A concert piece that bridges classical composition techniques with cinematic musical language. The work pays homage to Jerry Goldsmith\'s Star Trek main title, exploring how film music conventions can translate back into the concert hall.',
+        oceanDesc: 'An evocative composition inspired by the movement and mystery of the ocean. Blends impressionistic harmonies with modern rhythmic structures.',
+        radiantDesc: 'A reflective solo and chamber work exploring contrasts between light and darkness, both musically and emotionally.',
+        recordingComingSoon: 'Recording coming soon',
+        replaceWithAudio: 'Replace with audio or video player',
+        performanceNote: '🎭 <strong>Performance Experience:</strong> Works selected for <strong>RIT Artist Call</strong> and performed at <strong>Eastman SongSlam</strong> — bringing live performance experience into my compositional practice through chamber ensembles, duets, and community benefit concerts.',
+        ctaHeading: 'Let\'s Create Together',
+        ctaTypes: 'Currently accepting commissions for: <strong>Short film scores</strong> · <strong>Game soundtracks</strong> · <strong>Chamber commissions</strong> · <strong>Orchestral arrangements</strong>',
+        ctaEmail: 'Get In Touch',
+        ctaBack: '← Back to Home',
+        footerCopy: '© 2026 Zhuoran Chu 褚卓燃 | Film Scoring · Chamber Music · Game Audio · All Rights Reserved.'
+      },
+      zh: {
+        pageTitle: '作品 | 褚卓燃 Zhuoran Chu',
+        navHome: '首页',
+        navFilm: '电影',
+        navGame: '游戏',
+        navConcert: '音乐会',
+        navContact: '联系',
+        heroLabel: '作品集',
+        heroHeading: '精选作品',
+        heroText: '精选电影配乐、游戏音乐与音乐会作品。点击任一项目了解更多 — 音视频将随上线逐步补充。',
+        filmLabel: '电影配乐',
+        filmHeading: '电影与媒体项目',
+        whenDogsDreamDesc: '完整电影配乐 — 以梦境般的笔触探索狗狗内在世界的情感丰富之作。融合管弦乐的温暖与奇趣的织体。',
+        savingRyanDesc: '战争片配乐项目，着重研究厚重音效与音乐叙事的融合。在戏剧张力与情感清晰度之间取得平衡，是极具挑战性的项目之一。',
+        transformerDesc: '科幻配乐挑战，探索未来感音色与合成器织体。推动了我在管弦乐编配与电子音乐方面的能力边界。',
+        agent327Desc: '在伊斯曼完成的首部短片配乐项目。尝试了从悬疑到动作场面的多种音乐风格，以匹配银幕叙事。',
+        videoComingSoon: '视频即将上线',
+        replaceWithVideo: '替换为本地视频或嵌入式播放器',
+        gameLabel: '游戏音乐',
+        gameHeading: '游戏配乐',
+        toymareDesc1: '一款快节奏的解谜动作游戏，送货猫 Nox 需要重新组装玩具订单并抵御淘气的玩具。我为冬季章节创作了音乐 — 创作了适应探索、战斗与紧张送货氛围的动态曲目。',
+        toymareDesc2: '这个项目促使我思考互动音乐系统，以及作曲如何实时回应玩家行为。',
+        playToymare: '🎮 在 itch.io 试玩 Toymare →',
+        concertLabel: '音乐会作品',
+        concertHeading: '室内乐与独奏作品',
+        rondosDesc: '一部连接古典作曲技法与电影音乐语汇的音乐会作品。向 Jerry Goldsmith 的《星际迷航》主题致敬，探索电影音乐惯例如何回归音乐厅。',
+        oceanDesc: '一部受海洋律动与神秘启发的作品。融合印象派和声与现代节奏结构。',
+        radiantDesc: '一部沉思性的独奏与室内乐作品，在音乐与情感层面探索光与暗的对比。',
+        recordingComingSoon: '录音即将上线',
+        replaceWithAudio: '替换为音频或视频播放器',
+        performanceNote: '🎭 <strong>演出经历：</strong>作品入选 <strong>RIT Artist Call</strong> 并在 <strong>Eastman SongSlam</strong> 演出 — 通过室内乐团、二重奏与社区公益音乐会，将现场演出经验融入作曲实践。',
+        ctaHeading: '一起创作',
+        ctaTypes: '目前接受以下委约：<strong>短片配乐</strong> · <strong>游戏原声</strong> · <strong>室内乐委约</strong> · <strong>管弦乐改编</strong>',
+        ctaEmail: '联系我',
+        ctaBack: '← 返回首页',
+        footerCopy: '© 2026 褚卓燃 Zhuoran Chu | 电影配乐 · 室内乐 · 游戏音乐 · 版权所有'
+      }
+    };
+
+    let currentLang = localStorage.getItem('zhuoran-lang') || 'en';
+
+    function setLanguage(lang) {
+      if (!TRANSLATIONS[lang]) lang = 'en';
+      currentLang = lang;
+      localStorage.setItem('zhuoran-lang', lang);
+      document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.dataset.i18n;
+        const text = TRANSLATIONS[lang][key];
+        if (text === undefined) return;
+        if (key === 'pageTitle') {
+          document.title = text;
+        } else if (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA') {
+          el.placeholder = text;
+        } else {
+          el.innerHTML = text;
+        }
+      });
+
+      const langEn = document.getElementById('langEn');
+      const langZh = document.getElementById('langZh');
+      if (langEn) langEn.classList.toggle('is-active', lang === 'en');
+      if (langZh) langZh.classList.toggle('is-active', lang === 'zh');
+    }
+
+    document.getElementById('langToggle').addEventListener('click', () => {
+      setLanguage(currentLang === 'en' ? 'zh' : 'en');
+    });
+
     const navbar = document.querySelector('.navbar');
     window.addEventListener('scroll', () => {
       navbar.classList.toggle('scrolled', window.scrollY > 50);
@@ -295,6 +413,8 @@
       });
     }, { threshold: 0.12 });
     fadeEls.forEach(el => observer.observe(el));
+
+    setLanguage(currentLang);
   </script>
 </body>
 </html>
